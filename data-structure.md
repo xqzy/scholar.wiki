@@ -5,7 +5,7 @@ per article labelling:
       - attacker (company)
       - victim
       - name
-   - tooling description
+   - secure / hacking tooling description
       - name of tooling
       - type of vulnerabiity
    -  vulnerability description
