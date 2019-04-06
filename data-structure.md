@@ -9,9 +9,12 @@ per article labelling:
       - name of tooling
       - type of vulnerabiity
    -  vulnerability description
+      -product name (vulnerable software)
    -  research report (covering more)
    -  approach description
       - e.g. supply chain
+- sector specific
+
 
 
 - incident relation 
